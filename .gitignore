@@ -1,0 +1,11 @@
+/.quarto/
+*.Rproj
+.Rproj.user
+.DS_Store
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
