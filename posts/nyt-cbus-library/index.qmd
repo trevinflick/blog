@@ -13,9 +13,7 @@ message: false
 
 A couple weeks ago the [Columbus Metropolitan Library posted a video on how to access the New York Times for free](https://www.instagram.com/reel/DQxkFxzkQmf/?igsh=end0Z3Z5MnR5aXI3). If you have a Columbus library card you can access all of the NYT including Cooking, Games, Wirecutter, and The Athletic. 
 
-{{< video nyt-cbus-library.mp4 >}}
-
-# Steps for Accessing NYT
+## Steps for Accessing NYT
 
 0. Prerequisite: You are an Ohio resident.
 
