@@ -1,0 +1,64 @@
+---
+title: "How to Read New York Times or Columbus Dispatch for Free (If You Live in Ohio)"
+author: "Trevin Flickinger"
+date: "2025-11-25"
+categories: [news, library, how-to]
+code-fold: true
+code-summary: "Show code"
+warning: false
+message: false
+---
+
+# New York Times
+
+A couple weeks ago the [Columbus Metropolitan Library posted a video on how to access the New York Times for free](https://www.instagram.com/reel/DQxkFxzkQmf/?igsh=end0Z3Z5MnR5aXI3). If you have a Columbus library card you can access all of the NYT including Cooking, Games, Wirecutter, and The Athletic. 
+
+{{< video nyt-cbus-library.mp4 >}}
+
+# Steps for Accessing NYT
+
+0. Prerequisite: You are an Ohio resident.
+
+1. [Get a Columbus Metropolitan Library card.](https://www.columbuslibrary.org/apply-library-card/) You can apply for one online or get one in person at one of 23 local library branches.
+
+2. Go to the [Columbus Metropolitan Library website](https://www.columbuslibrary.org/) and search for "NYT" with "Research Tools".
+
+![Columbus Library Main page](library-main-page.png){width=100%}
+
+3. Click the link for New York Times All Access
+
+![New York Times All Access page](nyt-all-access.png){width=100%}
+
+4. Redeem your NYT access code
+
+![New York Times access code](nyt-code.png){width=100%}
+
+5. Login to your NYT account or create one if necessary
+
+![New York Times Login screen](nyt-login.png)
+
+6. Enjoy your free NYT!
+
+7. As it states in the video, the code is only good for 24 hours so you'll have to repeat the process again.
+You can make it easier by creating a [shortcut on your iPhone](https://support.apple.com/guide/shortcuts/create-a-custom-shortcut-apd84c576f8c/ios) or [Android](https://www.howtogeek.com/895571/how-to-add-a-shortcut-to-pretty-much-anything-on-android/) or bookmark it.
+
+
+# Columbus Dispatch
+
+1. Assuming you already have a Columbus Library card. Go to the [Columbus Metropolitan Library website](https://www.columbuslibrary.org/) and search for "Columbus Dispatch" with "Research Tools".
+
+![Columbus Library Main page](dispatch-main-page.png){width=100%}
+
+2. Click the link for Columbus Dispatch Digital.
+
+![Columbus Dispatch digital page](columbus-dispatch-digital.png){width=100%}
+
+3. There are a few ways to read the Dispatch. Click to access articles via web-source only (text), read non-web edition (text), or you can read a digital image of the paper as well. If there's an interactive feature in an article, that may not be available via this method but it gets you 99% of the way there.
+
+![Columbus Dispatch historical and current page](dispatch-historical-and-current.png){width=100%}
+
+# Support Columbus Metropolitan Library Workers
+
+![Columbus Downtown library atrium via Wikimedia](library-atrium.jpg){width=100%}
+
+The library is a wonderful resource and the workers there are amazing. [Columbus Metropolitan Library workers are forming their union!](https://ohiocapitaljournal.com/2025/11/18/workers-at-one-of-ohios-largest-library-systems-set-to-unionize/) [**Add your name to pledge your support for CML workers!**](https://oft-aft.org/cml)
